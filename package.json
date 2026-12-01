@@ -1,0 +1,14 @@
+{
+  "name": "ai-animation-toolkit",
+  "version": "1.0.0",
+  "description": "Ready-made CSS animations plus an optional AI command that turns plain English into CSS keyframes.",
+  "main": "src/index.js",
+  "bin": { "ait": "bin/cli.js" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node test/test.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["css", "animation", "keyframes", "ai", "cli"],
+  "license": "MIT"
+}
